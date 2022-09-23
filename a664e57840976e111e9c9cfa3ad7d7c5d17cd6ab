@@ -1,5 +1,40 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e6196325_ca127cdf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35857
+      },
+      "writtenOn": "2022-09-23T17:26:22Z",
+      "side": 1,
+      "message": "Do you know why a bunch of files show up as deleted",
+      "revId": "a664e57840976e111e9c9cfa3ad7d7c5d17cd6ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "05c961e0_f0691e9b",
+        "filename": "libc/kernel/uapi/linux/netfilter/nfnetlink.h",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35857
+      },
+      "writtenOn": "2022-09-23T17:26:22Z",
+      "side": 1,
+      "message": "What does it mean that gerrit shows that this file was deleted?",
+      "revId": "a664e57840976e111e9c9cfa3ad7d7c5d17cd6ab",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
