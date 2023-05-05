@@ -112,7 +112,11 @@ struct ipt_replace {
   unsigned int hook_entry[NF_INET_NUMHOOKS];
   unsigned int underflow[NF_INET_NUMHOOKS];
   unsigned int num_counters;
+<<<<<<< HEAD   (1142b9 [starnix] Add required netfilter headers back)
   struct xt_counters __user * counters;
+=======
+  struct xt_counters  * counters;
+>>>>>>> BRANCH (aaaf46 Merge "Nullability check for uio module.")
   struct ipt_entry entries[];
 };
 struct ipt_get_entries {
