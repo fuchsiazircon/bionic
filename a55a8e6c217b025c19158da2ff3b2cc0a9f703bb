@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dd558ddd_55b40e80",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35857
+      },
+      "writtenOn": "2023-12-18T23:21:43Z",
+      "side": 1,
+      "message": "Why do we have to delete these headers?",
+      "revId": "a55a8e6c217b025c19158da2ff3b2cc0a9f703bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
