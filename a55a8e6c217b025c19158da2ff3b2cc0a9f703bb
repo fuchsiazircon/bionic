@@ -16,6 +16,24 @@
       "message": "Why do we have to delete these headers?",
       "revId": "a55a8e6c217b025c19158da2ff3b2cc0a9f703bb",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19eaab72_e7a6a2a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10421
+      },
+      "writtenOn": "2023-12-18T23:31:44Z",
+      "side": 1,
+      "message": "See https://fuchsia-review.git.corp.google.com/c/third_party/android.googlesource.com/platform/bionic/+/472743 where they were deleted initially.",
+      "parentUuid": "dd558ddd_55b40e80",
+      "revId": "a55a8e6c217b025c19158da2ff3b2cc0a9f703bb",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
