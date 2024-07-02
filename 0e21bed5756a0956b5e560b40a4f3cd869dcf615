@@ -16,6 +16,24 @@
       "message": "We just need to make sure we don\u0027t add any headers that are case-insensitive name matches for each other.",
       "revId": "0e21bed5756a0956b5e560b40a4f3cd869dcf615",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec62614c_a0ab31f5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 61494
+      },
+      "writtenOn": "2024-07-02T18:08:41Z",
+      "side": 1,
+      "message": "Ack, thanks.",
+      "parentUuid": "2a356fc1_9b821bbf",
+      "revId": "0e21bed5756a0956b5e560b40a4f3cd869dcf615",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
