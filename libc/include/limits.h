@@ -115,7 +115,13 @@
 #define SSIZE_MAX LONG_MAX
 
 /** Maximum number of bytes in a multibyte character. */
+// TODO(b/383569254): The guard here is placed to resolve a build issue where
+// some binaries include both our clang headers and bionic headers, leading to a
+// conflict in MB_LEN_MAX definitions. Once this is resolved and the header
+// includes are set up correctly, remove the guard around this define.
+#if !defined(MB_LEN_MAX)
 #define MB_LEN_MAX 4
+#endif  // !defined(MB_LEN_MAX)
 
 /** Default process priority. */
 #define NZERO 20
