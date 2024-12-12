@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d52cdc87_a3a17917",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2024-12-12T22:55:23Z",
+      "side": 1,
+      "message": "Unforking this file to make uprevs easier.\n\nWe have other forks in this repo to deal with case collisions, but those are easier to merge around.",
+      "revId": "376fdfe999803f0e3dafb8e1830d806a146ab686",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
