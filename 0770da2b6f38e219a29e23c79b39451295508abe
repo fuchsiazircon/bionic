@@ -16,6 +16,24 @@
       "message": "we didn\u0027t have an #endif for this",
       "revId": "0770da2b6f38e219a29e23c79b39451295508abe",
       "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9be833c_3e268fa3",
+        "filename": "linker/linker.cpp",
+        "patchSetId": 2
+      },
+      "lineNbr": 884,
+      "author": {
+        "id": 5030
+      },
+      "writtenOn": "2024-12-12T23:20:18Z",
+      "side": 0,
+      "message": "Acknowledged",
+      "parentUuid": "9c073b9b_03e83041",
+      "revId": "0770da2b6f38e219a29e23c79b39451295508abe",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
     }
   ]
 }
