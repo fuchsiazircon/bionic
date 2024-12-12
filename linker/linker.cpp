@@ -78,10 +78,7 @@
 #include "private/bionic_asm_note.h"
 #include "private/bionic_call_ifunc_resolver.h"
 #include "private/bionic_globals.h"
-
-#if defined(__linux__)
 #include "ziparchive/zip_archive.h"
-#endif
 
 static std::unordered_map<void*, size_t> g_dso_handle_counters;
 
@@ -881,8 +878,6 @@ soinfo* find_containing_library(const void* p) {
   return nullptr;
 }
 
-#if defined(__linux__)
-
 class ZipArchiveCache {
  public:
   ZipArchiveCache() {}
@@ -996,18 +991,6 @@ static int open_library_in_zipfile(ZipArchiveCache* zip_archive_cache,
   return fd;
 }
 
-#elif defined(__Fuchsia__)
-
-class ZipArchiveCache {
- public:
-  ZipArchiveCache() {}
-
- private:
-  DISALLOW_COPY_AND_ASSIGN(ZipArchiveCache);
-};
-
-#endif
-
 static bool format_path(char* buf, size_t buf_size, const char* path, const char* name) {
   int n = async_safe_format_buffer(buf, buf_size, "%s/%s", path, name);
   if (n < 0 || n >= static_cast<int>(buf_size)) {
@@ -1022,12 +1005,9 @@ static int open_library_at_path(ZipArchiveCache* zip_archive_cache,
                                 const char* path, off64_t* file_offset,
                                 std::string* realpath) {
   int fd = -1;
-
-#if defined(__linux__)
   if (strstr(path, kZipFileSeparator) != nullptr) {
     fd = open_library_in_zipfile(zip_archive_cache, path, file_offset, realpath);
   }
-#endif
 
   if (fd == -1) {
     fd = TEMP_FAILURE_RETRY(open(path, O_RDONLY | O_CLOEXEC));
