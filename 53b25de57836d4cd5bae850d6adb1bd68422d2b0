@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f26ed505_690f2fa3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10421
+      },
+      "writtenOn": "2025-03-28T20:21:17Z",
+      "side": 1,
+      "message": "Maybe we should restore all of netfilter headers? they were removed to fix build on Mac, but we no longer need to worry about it",
+      "revId": "53b25de57836d4cd5bae850d6adb1bd68422d2b0",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269"
+    }
+  ]
+}
